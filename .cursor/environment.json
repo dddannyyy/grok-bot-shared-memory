@@ -1,0 +1,4 @@
+{
+  "name": "Grok Bot Shared Memory",
+  "install": "npm ci"
+}

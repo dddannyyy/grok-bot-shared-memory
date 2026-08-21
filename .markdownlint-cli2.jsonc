@@ -1,0 +1,17 @@
+{
+  // Only lint the repository's own docs, never dependencies.
+  "ignores": ["node_modules/**"],
+  "config": {
+    // Line length is not meaningful for prose-heavy documentation.
+    "MD013": false,
+    // Some fenced blocks are fill-in templates without a real language.
+    "MD040": false,
+    // Ordered "1./2./3." here are literal doc section labels inside bullets,
+    // not markdown list numbering, so don't enforce a numbering style.
+    "MD029": false,
+    // Template code blocks intentionally keep trailing "field: " placeholders.
+    "MD009": { "br_spaces": 2, "strict": false },
+    // Allow inline HTML for future flexibility.
+    "MD033": false
+  }
+}

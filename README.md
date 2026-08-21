@@ -48,6 +48,22 @@ What the main Grok needs to know right now:
 ## Files
 
 - `SKILL.md` — the skill itself
+- `README.md` — this overview
+- `scripts/validate-skill.mjs` — validates the skill frontmatter and internal doc links
+
+## Development
+
+This repo is documentation + a Grok skill, so the "build" is really content validation.
+
+```bash
+npm ci        # install the doc tooling (markdownlint + validator deps)
+npm run check # run markdown lint + skill/doc validation
+```
+
+Individual steps:
+
+- `npm run lint:md` — lint every Markdown file with markdownlint
+- `npm run validate:skill` — confirm `SKILL.md` has valid frontmatter and that internal links resolve
 
 ## Notes
 
