@@ -1,0 +1,17 @@
+{
+  "name": "grok-bot-shared-memory",
+  "version": "1.0.0",
+  "description": "Zero-API-credit shared memory bridge between the main Grok chat and Grok Bot, plus the docs/skill that describe it.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "lint:md": "markdownlint-cli2 \"**/*.md\"",
+    "validate:skill": "node scripts/validate-skill.mjs",
+    "check": "npm run lint:md && npm run validate:skill"
+  },
+  "devDependencies": {
+    "js-yaml": "^4.1.0",
+    "markdownlint-cli2": "^0.14.0"
+  }
+}
